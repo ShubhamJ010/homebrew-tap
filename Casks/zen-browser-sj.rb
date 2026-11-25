@@ -1,6 +1,6 @@
 cask "zen-browser-sj" do
-  version "1.24.3b.1"
-  sha256 "b0e85497d1ce0cd45881d1a5dc191019fc396bc174da6419102e49bf71a82552"
+  version "1.24.3b.2"
+  sha256 "19ff651ff9203a50120748fbad39c7a6228ad8aa83f4e946f1dfd0497632ce59"
 
   url "https://github.com/ShubhamJ010/desktop/releases/download/#{version}/zen-rc-macos-aarch64.zip"
   name "Zen Browser (SJ Build)"

@@ -4,7 +4,7 @@ cask "adb-ble" do
 
   url "https://github.com/ShubhamJ010/adb-ble/releases/download/v#{version}/AdbBle.dmg"
   name "ADB BLE"
-  desc "Menu bar macOS and Android companion for clipboard, alerts, media, and wireless ADB over BLE"
+  desc "Menu bar companion for clipboard, alerts, media, and wireless ADB"
   homepage "https://github.com/ShubhamJ010/adb-ble"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "adb-ble" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "AdbBle.app"
 
@@ -22,9 +22,7 @@ cask "adb-ble" do
 
   uninstall quit: "in.sj010.adbble.mac"
 
-  zap trash: [
-    "~/Library/Preferences/in.sj010.adbble.mac.plist",
-  ]
+  zap trash: "~/Library/Preferences/in.sj010.adbble.mac.plist"
 
   caveats <<~EOS
     ADB BLE requires Bluetooth permission on macOS and bundles the signed Android APK for phone setup.

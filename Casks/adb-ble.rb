@@ -1,6 +1,6 @@
 cask "adb-ble" do
   version "0.0.50"
-  sha256 "b709891efff966c25201e77ac25d39053d4540e9c489a2acaf18f313f6442528"
+  sha256 "13a0cdcdca7fdff9f4ce7763dc06bb93aaebf25da0a45c9acde881fca784bdee"
 
   url "https://github.com/ShubhamJ010/adb-ble/releases/download/v#{version}/AdbBle.dmg"
   name "ADB BLE"
